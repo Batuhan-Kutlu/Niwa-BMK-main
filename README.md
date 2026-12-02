@@ -316,8 +316,6 @@ Ik probeer cookies alleen te accepteren als ze nodig zijn. Na de workshop ben ik
 ## Practicum formulieren
 
 
-
-
 ## NS opdracht
 Met moeite is het me gelukt!
 ![alt text](readme-images/enesoevening.png) 
@@ -341,6 +339,13 @@ Ontwerpen die de gebruiker sturen of misleiden.
 3. **Waar moet je op letten bij human consent?**
 De gebruiker moet duidelijk begrijpen waarvoor hij toestemming geeft en zelf een vrije keuze kunnen maken.
 
+## Start eigen afbeeldingen ontwerpen
 
+Ik had voor de eerste sprint afbeeldingen gebruikt die niet mijn eigen waren. Om mijn Digital garden meer mijn eigen te maken wou ik dus mijn eigen afbeeldingen maken. Ik ging naar meneer nicky om te vragen hoe ik kon starten en liet mij een quick guide van photoshop zien. En kreeg een beetje hulp en richting om mijn eerste versie van mijn sakura tak te maken.
+![alt text](<readme-imgaes/eigen sakura.png>)
 
+## Practicum responsive grid
 
+![alt text](readme-images/pracwoens3.png)
+ ![alt text](readme-images/pracwoens2.png)
+  ![alt text](readme-images/pracwoens1.png)
