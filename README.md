@@ -301,5 +301,16 @@ Ik heb hierbij opnieuw hulp en tips gekregen van de hulpstudenten. Zij hebben mi
 
 Tijdelijke afbeeldingen!
 
+Met moeite is het me gelukt!
+![alt text](readme-images/enesoevening.png) 
+
+De website van Amazon.nl had variatie aan darkpatterns ik met me groepje de dark pattern van fake urgency
+![alt text](readme-images/herontwerp1.jpg) 
+
+![alt text](readme-images/wireframe1.jpg)
+
+![alt text](readme-images/shortcut.jpg) 
+
+
 
 
