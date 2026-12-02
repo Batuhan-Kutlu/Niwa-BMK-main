@@ -301,6 +301,9 @@ Ik heb hierbij opnieuw hulp en tips gekregen van de hulpstudenten. Zij hebben mi
 
 Tijdelijke afbeeldingen!
 
+## Instellen van web3form
+![alt text](readme-images/web3form.png)
+
 ## Checkout maandag 31 nov
 
 1. **Wat zijn HTML landmark role elements?**
@@ -309,6 +312,9 @@ Dit zijn HTML elementen die belangrijke delen van een website aangeven, zoals (h
 Ze geven de structuur en hiërarchie van je pagina aan.
 3. **Hoe ga jij met cookies om?**
 Ik probeer cookies alleen te accepteren als ze nodig zijn. Na de workshop ben ik bewuster geworden van cookies en let ik meer op waarvoor ik toestemming geef. Ik vind het belangrijk dat duidelijk wordt uitgelegd wat er met mijn gegevens gebeurt.
+
+## Practicum formulieren
+
 
 
 
