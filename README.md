@@ -301,6 +301,17 @@ Ik heb hierbij opnieuw hulp en tips gekregen van de hulpstudenten. Zij hebben mi
 
 Tijdelijke afbeeldingen!
 
+## Checkout maandag 31 nov
+
+1. **Wat zijn HTML landmark role elements?**
+Dit zijn HTML elementen die belangrijke delen van een website aangeven, zoals (header), (nav), (main) en (footer). 
+2. **Wat zijn heading elementen en hoe horen deze 'genest' te worden?**
+Ze geven de structuur en hiërarchie van je pagina aan.
+3. **Hoe ga jij met cookies om?**
+Ik probeer cookies alleen te accepteren als ze nodig zijn. Na de workshop ben ik bewuster geworden van cookies en let ik meer op waarvoor ik toestemming geef. Ik vind het belangrijk dat duidelijk wordt uitgelegd wat er met mijn gegevens gebeurt.
+
+
+
 ## NS opdracht
 Met moeite is het me gelukt!
 ![alt text](readme-images/enesoevening.png) 
@@ -314,6 +325,15 @@ Vervolgens hadden we een herontwerp gemaatk waarin er staat wanneer de volgende 
 ## Shortcuts screenreader
 
 ![alt text](readme-images/shortcut.jpg) 
+
+## Checkout Woensdag 2 dec
+
+1. **Wat is een wireflow?**
+Een wireflow laat zien welke schermen een gebruiker doorloopt en hoe ze met elkaar verbonden zijn.
+2. **Wat zijn dark UX patterns?**
+Ontwerpen die de gebruiker sturen of misleiden.
+3. **Waar moet je op letten bij human consent?**
+De gebruiker moet duidelijk begrijpen waarvoor hij toestemming geeft en zelf een vrije keuze kunnen maken.
 
 
 
