@@ -301,13 +301,17 @@ Ik heb hierbij opnieuw hulp en tips gekregen van de hulpstudenten. Zij hebben mi
 
 Tijdelijke afbeeldingen!
 
+## NS opdracht
 Met moeite is het me gelukt!
 ![alt text](readme-images/enesoevening.png) 
 
-De website van Amazon.nl had variatie aan darkpatterns ik met me groepje de dark pattern van fake urgency
+De website van Amazon.nl had variatie aan darkpatterns ik met me groepje de dark pattern van fake urgency/schaarste.
+![alt text](readme-images/wireframe1.jpg)
+
+Vervolgens hadden we een herontwerp gemaatk waarin er staat wanneer de volgende restock is zodat de gebruikers weten dat als ze deze voorraad missen dat ze dan over bijvoorbeeld 2 weken weer kunnen bestellen.
 ![alt text](readme-images/herontwerp1.jpg) 
 
-![alt text](readme-images/wireframe1.jpg)
+## Shortcuts screenreader
 
 ![alt text](readme-images/shortcut.jpg) 
 
