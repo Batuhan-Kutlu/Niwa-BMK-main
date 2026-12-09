@@ -13,20 +13,28 @@
     <link rel="stylesheet" href="style.css">
 
    
-</head>
-
-<body>
-
 <header>
-    <a href="index.html">NIWA BK</a>
 
-    <button>☰x</button>
+    <a class="skiplink" href="#werelden">
+        Ga direct naar inhoud
+    </a>
+
+   
+
+    <nav aria-label="Hoofdnavigatie">
+        <ul>
+            <li><a href="#goshuin">Goshuin</a></li>
+            <li><a href="#werelden">Mijn werelden</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
 </header>
 
 
 <main>
 
-    <section class="hero">
+    <section class="hero" id="hero">
 
         <img
             class="colosseum"
@@ -55,7 +63,7 @@
     </section>
 
 
-    <section class="goshuin">
+    <section class="goshuin" id="goshuin">
 
         <h2>Goshuin</h2>
 
@@ -75,7 +83,7 @@
     </section>
 
 
-    <section class="werelden">
+    <section class="werelden" id="werelden">
         <h2>Mijn Werelden</h2>
 
         <p>
@@ -126,12 +134,28 @@
 
     <p>NIWA BK</p>
 
-<form action="https://api.web3forms.com/submit" method="POST">
-  <input type="hidden" name="access_key" value="54e875ca-b3b7-4eab-8f52-30b12eb2b522">
-  <input type="text" name="name" required>
-  <input type="email" name="email" required>
-  <textarea name="message" required></textarea>
-  <button type="submit">Submit Form</button>
+
+<section class="contact">
+    <h2>Laat een bericht achter</h2>
+    <p>Heb je een vraag of wil je iets delen? Stuur mij een bericht.</p>
+
+    <form action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="54e875ca-b3b7-4eab-8f52-30b12eb2b522">
+
+        <label for="name">Naam</label>
+        <input type="text" id="name" name="name" placeholder="Jouw naam" required>
+
+        <label for="email">E-mailadres</label>
+        <input type="email" id="email" name="email" placeholder="Jouw e-mailadres" required>
+
+        <label for="message">Bericht</label>
+        <textarea id="message" name="message" placeholder="Schrijf je bericht..." required></textarea>
+
+        <button type="submit">Verstuur bericht </button>
+    </form>
+</section>
+
+
   
 </form>
 </footer>

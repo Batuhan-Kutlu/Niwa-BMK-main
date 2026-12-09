@@ -36,8 +36,17 @@ body {
 header {
     display: flex;
     justify-content: space-between;
+    align-items: center;
     padding: var(--ruimte);
     border-bottom: 1px solid var(--tekst);
+}
+
+header nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
 }
 
 header a {
@@ -189,4 +198,71 @@ footer {
        min-height: 10em;
        margin-top: -7rem;
    }
+}
+
+
+.contact {
+    background-color: var(--papier);
+    padding: 40px var(--ruimte);
+    text-align: left;
+}
+
+.contact h2 {
+    text-align: center;
+    font-style: italic;
+}
+
+.contact p {
+    text-align: center;
+    line-height: 1.6;
+}
+
+.contact form {
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+.contact label {
+    display: block;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    margin-top: 8px;
+    background-color: transparent;
+    border: 1px solid var(--steen);
+    font-family: Georgia, serif;
+    color: var(--tekst);
+}
+
+
+
+.contact button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: 1px solid var(--rood);
+    border-radius: 30px;
+    color: var(--rood);
+    font-family: Georgia, serif;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background-color: var(--rood);
+    color: var(--papier);
+}
+
+html {
+    scroll-behavior: smooth;
+    
+    @media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
 }

@@ -433,4 +433,17 @@ Ik vind het lastig om rekening te houden met mensen die slechtziend of blind zij
 - Links moeten duidelijk herkenbaar zijn.
 
 
+## Reflectie – Practicum Formulieren
 
+Tijdens dit practicum en de theorie van de practicum formulieren heb ik geleerd hoe ik een formulier maak met HTML en hoe ik dit kan vormgeven met CSS. Ik heb geleerd waarvoor onderdelen zoals `form`, `label`, `input` en `textarea` worden gebruikt. Ook heb ik geleerd dat je met `required` ervoor zorgt dat iemand een veld verplicht moet invullen. Met CSS kun je het formulier overzichtelijk maken door bijvoorbeeld ruimte, kleuren en randen toe te voegen.
+
+ **Toepassing op NIWA BK**
+
+Ik heb deze kennis toegepast op het contactformulier van mijn website NIWA BK. Bezoekers kunnen hier hun naam, e-mailadres en bericht invullen. Ik heb bij elk invoerveld een label geplaatst, zodat duidelijk is wat iemand moet invullen. Ook heb ik het e-mailveld het juiste type gegeven. Voor de vormgeving heb ik mijn eigen kleuren en lettertypes gebruikt, zodat het formulier bij de stijl van NIWA BK past.
+
+**Waar ik tegenaan liep**
+
+Ik vond het soms lastig om de HTML en CSS goed met elkaar te combineren. Vooral het netjes plaatsen en vormgeven van de invoervelden kostte wat tijd. Ook moest ik goed begrijpen hoe de verschillende onderdelen van een formulier werken. Door dingen uit te proberen, kreeg ik steeds beter door hoe ik het formulier kon aanpassen en verbeteren.
+
+
+## Toevoegen van skiplink en navigatie
