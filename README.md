@@ -349,3 +349,66 @@ Ik had voor de eerste sprint afbeeldingen gebruikt die niet mijn eigen waren. Om
 ![alt text](readme-images/pracwoens3.png)
  ![alt text](readme-images/pracwoens2.png)
   ![alt text](readme-images/pracwoens1.png)
+
+
+## Bi-weekly Geek 2:
+
+![alt text](readme-images/bwg2.jpg)
+![alt text](readme-images/bwg22.jpg)
+
+## Toegankelijkheid testen aantekeningen
+
+![alt text](readme-images/tta.jpg)
+
+## Screenreader test: NIWA BK
+
+**Headings**
+
+De headings op mijn website zijn logisch opgebouwd. Ik gebruik 1 `<h1>` voor de hoofdtitel NIWA BK en twee `<h2>`-elementen voor de onderdelen Goshuin en Mijn Werelden. Hierdoor kan iemand met een screenreader makkelijk herkennen welke onderdelen op de pagina staan.
+
+**Interactie elementen**
+
+De meeste links op mijn website hebben een duidelijke naam. Bijvoorbeeld 'Ontdek mijn wereld', 'Bekijk mijn stempels' en de links naar Interesses, Projecten, Reizen en Toekomst.
+
+Ik kwam wel een paar verbeterpunten tegen. Mijn menuknop had geen duidelijke beschrijving en de afbeelding van de poort had geen alt tekst. Ook heb ik bij mijn contactformulier labels toegevoegd, zodat duidelijk is wat iemand bij de invoervelden moet invullen.
+
+
+**Aanpassingen**
+
+Ik heb ontdekt dat er nog een paar verbeteringen nodig zijn voor de toegankelijkheid van mijn website:
+
+- **Skiplink toevoegen:** Hiermee kan iemand met een screenreader of toetsenbord de navigatie overslaan en direct naar de hoofdinhoud van de website gaan.
+- **Duidelijke alt tekst toevoegen:** De poort afbeelding had nog geen alt tekst. Ik heb een beschrijving toegevoegd, zodat een screenreader kan vertellen waar de afbeelding voor staat.
+
+Hierdoor wordt mijn website makkelijker te gebruiken voor mensen die een screenreader of toetsenbord gebruiken.
+
+Ik kwam wel een paar verbeterpunten tegen. Mijn menuknop had geen duidelijke beschrijving en de afbeelding van de poort had geen alt-tekst. Ook heb ik bij mijn contactformulier labels toegevoegd, zodat duidelijk is wat iemand bij de invoervelden moet invullen.
+
+**Conclusie**
+
+Door deze controle ben ik erachter gekomen dat niet alleen het uiterlijk van mijn website belangrijk is, maar ook hoe iemand de website gebruikt. Met een paar kleine aanpassingen kan ik NIWA BK toegankelijker maken voor mensen die een screenreader gebruiken.
+
+**Aanpassingen**
+
+Ik heb ontdekt dat er nog een paar verbeteringen nodig zijn voor de toegankelijkheid van mijn website:
+
+- **Skiplink toevoegen:** Hiermee kan iemand met een screenreader of toetsenbord de navigatie overslaan en direct naar de hoofdinhoud van de website gaan.
+- **Duidelijke alt-tekst toevoegen:** De poort-afbeelding had nog geen alt-tekst. Ik heb een beschrijving toegevoegd, zodat een screenreader kan vertellen waar de afbeelding voor staat.
+
+Hierdoor wordt mijn website makkelijker te gebruiken voor mensen die een screenreader of toetsenbord gebruiken.
+
+
+## Check out maandag 7 dec
+
+**1. Waar staat WCAG en A11y voor?**
+
+WCAG staat voor Web Content Accessibility Guidelines. Dit zijn richtlijnen om websites toegankelijk te maken voor iedereen. A11y is een website. De 11 staat voor de elf letters tussen de A en de Y.
+
+**2. Wat vind je lastiger, je laptop/websites alleen met een toetsenbord bedienen of met een screenreader? Waarom? Waar moet je nog mee oefenen?**
+
+Ik vind het werken met een screenreader lastiger. Je moet goed luisteren en onthouden waar je op de website bent. Met alleen een toetsenbord navigeren vind ik makkelijker, maar ik moet nog oefenen met het gebruiken van VoiceOver en het herkennen van verschillende onderdelen op een website.
+
+**3. Met welke beperking rekening houden vind je het meest lastig? Vind je dat je beperkt wordt in wat je kunt ontwerpen?**
+
+Ik vind het lastig om rekening te houden met mensen die slechtziend of blind zijn. Als designer ben je vaak bezig met visuele elementen, kleuren en afbeeldingen. Toch vind ik niet dat dit mij beperkt in mijn ontwerpen. Het zorgt er juist voor dat ik beter nadenk over toegankelijkheid. 
+
