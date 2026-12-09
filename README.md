@@ -412,3 +412,25 @@ Ik vind het werken met een screenreader lastiger. Je moet goed luisteren en onth
 
 Ik vind het lastig om rekening te houden met mensen die slechtziend of blind zijn. Als designer ben je vaak bezig met visuele elementen, kleuren en afbeeldingen. Toch vind ik niet dat dit mij beperkt in mijn ontwerpen. Het zorgt er juist voor dat ik beter nadenk over toegankelijkheid. 
 
+## Wat heb ik uit het practicum di: toegankelijkheid
+
+**1. Toetsenbord**
+- Een website moet je met het toetsenbord kunnen bedienen.
+- Met de Tab-toets kun je door links en andere interactieve elementen navigeren.
+- Een skiplink geeft gebruikers de mogelijkheid om direct naar de hoofdinhoud te gaan.
+
+**2. Screenreader en bibberhanden**
+- Gebruik duidelijke HTML-elementen, zoals (nav) en (main), in plaats van overal (div) te gebruiken.
+- Gebruik (h1) en (h2) voor duidelijke koppen.
+- Geef afbeeldingen een beschrijvende alt-tekst.
+- Zet navigatielinks in een (ul) met (li) elementen.
+- Gebruik labels bij invoervelden in een formulier, zodat duidelijk is wat iemand moet invullen.
+- Gebruik het juiste inputtype, zoals email of tel.
+
+**3. Contrast**
+- Zorg dat tekst goed leesbaar is tegenover de achtergrond.
+- Gebruik voldoende contrast tussen tekst en achtergrond.
+- Links moeten duidelijk herkenbaar zijn.
+
+
+
