@@ -86,15 +86,15 @@ p {
     font-size: 12px;
 }
 
-section a {
-    /* display: inline-block;
+/* section a {
+    display: inline-block;
     padding: 5px 10px;
     border: 2px solid var(--rood);
     border-radius: 30px;
     color: var(--rood);
-    text-decoration: none; */
+    text-decoration: none; 
     
-}
+} */
 
 /* li a:hover {
     background-color: var(--rood);
@@ -266,3 +266,4 @@ html {
     }
 }
 }
+

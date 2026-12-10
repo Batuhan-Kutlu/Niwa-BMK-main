@@ -181,7 +181,7 @@ Mogelijk typografie mix met kallografie van goshuin en de klassiekheid van de ro
 
 
 
-## Check-out
+## Check out
 
 **1. Waar werkt Visual Research in 3 stappen naartoe?**
 
@@ -364,7 +364,7 @@ Ik had voor de eerste sprint afbeeldingen gebruikt die niet mijn eigen waren. Om
 
 **Headings**
 
-De headings op mijn website zijn logisch opgebouwd. Ik gebruik 1 `<h1>` voor de hoofdtitel NIWA BK en twee `<h2>`-elementen voor de onderdelen Goshuin en Mijn Werelden. Hierdoor kan iemand met een screenreader makkelijk herkennen welke onderdelen op de pagina staan.
+De headings op mijn website zijn logisch opgebouwd. Ik gebruik 1 `<h1>` voor de hoofdtitel NIWA BK en twee `<h2>` elementen voor de onderdelen Goshuin en Mijn Werelden. Hierdoor kan iemand met een screenreader makkelijk herkennen welke onderdelen op de pagina staan.
 
 **Interactie elementen**
 
@@ -444,6 +444,40 @@ Ik heb deze kennis toegepast op het contactformulier van mijn website NIWA BK. B
 **Waar ik tegenaan liep**
 
 Ik vond het soms lastig om de HTML en CSS goed met elkaar te combineren. Vooral het netjes plaatsen en vormgeven van de invoervelden kostte wat tijd. Ook moest ik goed begrijpen hoe de verschillende onderdelen van een formulier werken. Door dingen uit te proberen, kreeg ik steeds beter door hoe ik het formulier kon aanpassen en verbeteren.
-
+![alt text](readme-images/formulier.png) 
 
 ## Toevoegen van skiplink en navigatie
+![alt text](readme-images/skiplink.png) 
+
+
+## Verbeteren verbeteren verbeteren
+
+
+![alt text](<readme-images/aantekeningen 9-12-2026.png>)
+Aantekeningen van de uitleg van meneer Sanne
+
+![alt text](readme-images/reducesmotion.png)
+Na de uitleg van sanne heb ik geleerd hoe ik de scroll behavior kan aanpassen en toegepast op de website.
+
+![alt text](readme-images/hulpstudenten.png) 
+Met de hulp van hulpstudenten heb ik in de les geleerd hoe je de background image kan positioneren.
+
+![alt text](readme-images/aipromptboog.png)
+De huidige boog aangepast met een AI prompt om het nieuwe idee mogelijk te maken.
+![alt text](readme-images/Romeinseboog.jpg)
+De boog aanpassen in illustrator om het passend te maken bij de huidige stijl.
+
+![alt text](readme-images/denkproces.jpg)
+Na praten met mevrouw Charley ben ik op een nieuw idee gekomen die mogelijk is voor de sectie werelden.
+
+## privacy van bezoekers
+
+Ik heb in mijn HTML een privacygedeelte toegevoegd aan het contactformulier. Hierin informeer ik bezoekers over wat er met hun gegevens gebeurt en waarvoor deze worden gebruikt. Ook heb ik een verplicht vinkje toegevoegd waarmee bezoekers akkoord moeten gaan voordat ze hun bericht kunnen versturen. Zo houd ik rekening met de privacy van mijn bezoekers.
+
+![alt text](readme-images/privacy.png)
+
+![alt text](readme-images/html_check.png)
+
+
+
+
