@@ -1,12 +1,15 @@
 :root {
-    --achtergrond: #eee5d7;
-    --papier: #f5eee3;
-    --steen: #d8cbb8;
-    --tekst: #211c18;
-    --rood: #9b302f;
+    color-scheme: light;
+
+    --achtergrond: light-dark(#eee5d7, #211c18);
+    --papier: light-dark(#f5eee3, #302923);
+    --steen: light-dark(#d8cbb8, #65574b);
+    --tekst: light-dark(#211c18, #eee5d7);
+    --rood: light-dark(#9b302f, #d87870);
     --ruimte: 20px;
-    --achtergrondgs: #deceb5;
+    --achtergrondgs: light-dark(#deceb5, #393029);
 }
+
 
 body {
     margin: 0;
@@ -267,3 +270,33 @@ html {
 }
 }
 
+.light-dark {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.light-dark label {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+}
+
+.light-dark input {
+    width: auto;
+    margin: 0;
+    accent-color: var(--rood);
+}
+
+:root:has([value="auto-theme"]:checked) {
+    color-scheme: light dark;
+}
+
+:root:has([value="light-theme"]:checked) {
+    color-scheme: light;
+}
+
+:root:has([value="dark-theme"]:checked) {
+    color-scheme: dark;
+}

@@ -301,6 +301,10 @@ Ik heb hierbij opnieuw hulp en tips gekregen van de hulpstudenten. Zij hebben mi
 
 Tijdelijke afbeeldingen!
 
+## Zelfevaluatie sprint 1
+
+![alt text](readme-images/zelfevaluatie1.jpg)
+
 ## Instellen van web3form
 ![alt text](readme-images/web3form.png)
 
@@ -320,7 +324,7 @@ Ik probeer cookies alleen te accepteren als ze nodig zijn. Na de workshop ben ik
 Met moeite is het me gelukt!
 ![alt text](readme-images/enesoevening.png) 
 
-De website van Amazon.nl had variatie aan darkpatterns ik met me groepje de dark pattern van fake urgency/schaarste.
+De website van Amazon.nl had variatie aan darkpatterns ik had met mijn groepje de dark pattern van fake urgency/schaarste gekozen.
 ![alt text](readme-images/wireframe1.jpg)
 
 Vervolgens hadden we een herontwerp gemaatk waarin er staat wanneer de volgende restock is zodat de gebruikers weten dat als ze deze voorraad missen dat ze dan over bijvoorbeeld 2 weken weer kunnen bestellen.
@@ -342,7 +346,7 @@ De gebruiker moet duidelijk begrijpen waarvoor hij toestemming geeft en zelf een
 ## Start eigen afbeeldingen ontwerpen
 
 Ik had voor de eerste sprint afbeeldingen gebruikt die niet mijn eigen waren. Om mijn Digital garden meer mijn eigen te maken wou ik dus mijn eigen afbeeldingen maken. Ik ging naar meneer nicky om te vragen hoe ik kon starten en liet mij een quick guide van photoshop zien. En kreeg een beetje hulp en richting om mijn eerste versie van mijn sakura tak te maken.
-![alt text](<readme-imgaes/eigen sakura.png>)
+![alt text](<readme-images/eigensakura1.png>)
 
 ## Practicum responsive grid
 
@@ -372,30 +376,12 @@ De meeste links op mijn website hebben een duidelijke naam. Bijvoorbeeld 'Ontdek
 
 Ik kwam wel een paar verbeterpunten tegen. Mijn menuknop had geen duidelijke beschrijving en de afbeelding van de poort had geen alt tekst. Ook heb ik bij mijn contactformulier labels toegevoegd, zodat duidelijk is wat iemand bij de invoervelden moet invullen.
 
-
 **Aanpassingen**
 
 Ik heb ontdekt dat er nog een paar verbeteringen nodig zijn voor de toegankelijkheid van mijn website:
 
 - **Skiplink toevoegen:** Hiermee kan iemand met een screenreader of toetsenbord de navigatie overslaan en direct naar de hoofdinhoud van de website gaan.
 - **Duidelijke alt tekst toevoegen:** De poort afbeelding had nog geen alt tekst. Ik heb een beschrijving toegevoegd, zodat een screenreader kan vertellen waar de afbeelding voor staat.
-
-Hierdoor wordt mijn website makkelijker te gebruiken voor mensen die een screenreader of toetsenbord gebruiken.
-
-Ik kwam wel een paar verbeterpunten tegen. Mijn menuknop had geen duidelijke beschrijving en de afbeelding van de poort had geen alt-tekst. Ook heb ik bij mijn contactformulier labels toegevoegd, zodat duidelijk is wat iemand bij de invoervelden moet invullen.
-
-**Conclusie**
-
-Door deze controle ben ik erachter gekomen dat niet alleen het uiterlijk van mijn website belangrijk is, maar ook hoe iemand de website gebruikt. Met een paar kleine aanpassingen kan ik NIWA BK toegankelijker maken voor mensen die een screenreader gebruiken.
-
-**Aanpassingen**
-
-Ik heb ontdekt dat er nog een paar verbeteringen nodig zijn voor de toegankelijkheid van mijn website:
-
-- **Skiplink toevoegen:** Hiermee kan iemand met een screenreader of toetsenbord de navigatie overslaan en direct naar de hoofdinhoud van de website gaan.
-- **Duidelijke alt-tekst toevoegen:** De poort-afbeelding had nog geen alt-tekst. Ik heb een beschrijving toegevoegd, zodat een screenreader kan vertellen waar de afbeelding voor staat.
-
-Hierdoor wordt mijn website makkelijker te gebruiken voor mensen die een screenreader of toetsenbord gebruiken.
 
 
 ## Check out maandag 7 dec
@@ -457,17 +443,23 @@ Ik vond het soms lastig om de HTML en CSS goed met elkaar te combineren. Vooral 
 Aantekeningen van de uitleg van meneer Sanne
 
 ![alt text](readme-images/reducesmotion.png)
+
 Na de uitleg van sanne heb ik geleerd hoe ik de scroll behavior kan aanpassen en toegepast op de website.
 
 ![alt text](readme-images/hulpstudenten.png) 
+
 Met de hulp van hulpstudenten heb ik in de les geleerd hoe je de background image kan positioneren.
 
 ![alt text](readme-images/aipromptboog.png)
+
 De huidige boog aangepast met een AI prompt om het nieuwe idee mogelijk te maken.
+
 ![alt text](readme-images/Romeinseboog.jpg)
+
 De boog aanpassen in illustrator om het passend te maken bij de huidige stijl.
 
 ![alt text](readme-images/denkproces.jpg)
+
 Na praten met mevrouw Charley ben ik op een nieuw idee gekomen die mogelijk is voor de sectie werelden.
 
 ## privacy van bezoekers
@@ -479,5 +471,11 @@ Ik heb in mijn HTML een privacygedeelte toegevoegd aan het contactformulier. Hie
 ![alt text](readme-images/html_check.png)
 
 
+## Overige bronnen
 
+https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/required
+
+https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/form
+
+https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
 
